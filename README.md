@@ -39,7 +39,7 @@ MQTT (TDengine) → Kafka → Bronze (PostgreSQL) → Silver (dbt) → Gold (dbt
 
 *Dashboard showing daily site summary (total AC power, performance ratio, availability).*
 
-## 🛠️ How to Run the Project
+##  How to Run the Project
 
 ### Prerequisites
 - Docker & Docker Compose
@@ -85,23 +85,22 @@ streamlit run dashboard/app.py
 Then open http://localhost:8501.
 
 ##  Project Structure
-text
 .
 ├── docker-compose.yml
 ├── .env.example
 ├── dbt/
 │   ├── dbt_project.yml
-│   ├── models/
-│   │   ├── sources.yml
-│   │   ├── silver/
-│   │   │   ├── silver_sites.sql
-│   │   │   ├── silver_weather.sql
-│   │   │   ├── silver_inverters.sql
-│   │   │   └── silver_grid.sql
-│   │   └── gold/
-│   │       ├── gold_daily_site_summary.sql
-│   │       ├── gold_inverter_performance.sql
-│   │       └── gold_weather_impact.sql
+│   └── models/
+│       ├── sources.yml
+│       ├── silver/
+│       │   ├── silver_sites.sql
+│       │   ├── silver_weather.sql
+│       │   ├── silver_inverters.sql
+│       │   └── silver_grid.sql
+│       └── gold/
+│           ├── gold_daily_site_summary.sql
+│           ├── gold_inverter_performance.sql
+│           └── gold_weather_impact.sql
 ├── airflow/
 │   └── dags/
 │       └── dbt_solar_pipeline.py
