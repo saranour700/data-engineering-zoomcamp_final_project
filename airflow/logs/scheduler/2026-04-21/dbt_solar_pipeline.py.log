@@ -706,3 +706,199 @@
 [2026-04-21T20:16:09.395+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:16:09.394+0000] {dag.py:2915} INFO - Sync 1 DAGs
 [2026-04-21T20:16:09.478+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:16:09.477+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:00:00+00:00, run_after=2026-04-21T20:10:00+00:00
 [2026-04-21T20:16:09.530+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.325 seconds
+[2026-04-21T20:16:39.687+0000] {processor.py:157} INFO - Started process (PID=703) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:16:39.689+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:16:39.691+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:16:39.691+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:16:39.721+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:16:39.784+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:16:39.783+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:16:39.892+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:16:39.892+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:00:00+00:00, run_after=2026-04-21T20:10:00+00:00
+[2026-04-21T20:16:40.265+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.585 seconds
+[2026-04-21T20:17:10.593+0000] {processor.py:157} INFO - Started process (PID=708) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:17:10.598+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:17:10.600+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:17:10.599+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:17:10.653+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:17:10.750+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:17:10.750+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:17:10.849+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:17:10.831+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:00:00+00:00, run_after=2026-04-21T20:10:00+00:00
+[2026-04-21T20:17:10.901+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.315 seconds
+[2026-04-21T20:17:41.160+0000] {processor.py:157} INFO - Started process (PID=713) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:17:41.162+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:17:41.164+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:17:41.163+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:17:41.194+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:17:41.258+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:17:41.258+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:17:41.326+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:17:41.326+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:00:00+00:00, run_after=2026-04-21T20:10:00+00:00
+[2026-04-21T20:17:41.375+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.222 seconds
+[2026-04-21T20:18:11.489+0000] {processor.py:157} INFO - Started process (PID=718) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:18:11.491+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:18:11.492+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:18:11.492+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:18:11.511+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:18:11.566+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:18:11.566+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:18:11.610+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:18:11.610+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:00:00+00:00, run_after=2026-04-21T20:10:00+00:00
+[2026-04-21T20:18:11.646+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.164 seconds
+[2026-04-21T20:18:41.918+0000] {processor.py:157} INFO - Started process (PID=723) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:18:41.921+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:18:41.924+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:18:41.923+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:18:41.963+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:18:42.038+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:18:42.038+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:18:42.109+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:18:42.108+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:00:00+00:00, run_after=2026-04-21T20:10:00+00:00
+[2026-04-21T20:18:42.154+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.242 seconds
+[2026-04-21T20:19:12.443+0000] {processor.py:157} INFO - Started process (PID=728) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:19:12.461+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:19:12.469+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:19:12.466+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:19:12.560+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:19:12.704+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:19:12.702+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:19:12.850+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:19:12.848+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:00:00+00:00, run_after=2026-04-21T20:10:00+00:00
+[2026-04-21T20:19:12.948+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.540 seconds
+[2026-04-21T20:19:43.346+0000] {processor.py:157} INFO - Started process (PID=733) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:19:43.348+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:19:43.350+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:19:43.349+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:19:43.383+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:19:43.458+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:19:43.457+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:19:43.539+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:19:43.539+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:00:00+00:00, run_after=2026-04-21T20:10:00+00:00
+[2026-04-21T20:19:43.838+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.511 seconds
+[2026-04-21T20:20:14.018+0000] {processor.py:157} INFO - Started process (PID=738) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:20:14.021+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:20:14.023+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:20:14.022+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:20:14.059+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:20:14.134+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:20:14.133+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:20:14.227+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:20:14.226+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:20:14.272+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.273 seconds
+[2026-04-21T20:20:44.406+0000] {processor.py:157} INFO - Started process (PID=743) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:20:44.409+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:20:44.412+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:20:44.411+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:20:44.443+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:20:44.522+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:20:44.522+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:20:44.581+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:20:44.581+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:20:44.634+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.237 seconds
+[2026-04-21T20:21:14.828+0000] {processor.py:157} INFO - Started process (PID=748) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:21:14.830+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:21:14.833+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:21:14.832+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:21:14.870+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:21:15.052+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:21:15.052+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:21:15.124+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:21:15.123+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:21:15.174+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.355 seconds
+[2026-04-21T20:21:45.643+0000] {processor.py:157} INFO - Started process (PID=753) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:21:45.648+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:21:45.650+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:21:45.649+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:21:45.705+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:21:45.813+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:21:45.813+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:21:45.909+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:21:45.909+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:21:46.000+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.365 seconds
+[2026-04-21T20:22:16.266+0000] {processor.py:157} INFO - Started process (PID=758) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:22:16.268+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:22:16.269+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:22:16.269+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:22:16.293+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:22:16.347+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:22:16.347+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:22:16.395+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:22:16.395+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:22:16.608+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.347 seconds
+[2026-04-21T20:22:46.833+0000] {processor.py:157} INFO - Started process (PID=763) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:22:46.835+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:22:46.837+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:22:46.836+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:22:46.866+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:22:46.928+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:22:46.927+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:22:47.195+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:22:47.194+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:22:47.232+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.405 seconds
+[2026-04-21T20:23:17.542+0000] {processor.py:157} INFO - Started process (PID=768) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:23:17.544+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:23:17.546+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:23:17.546+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:23:17.579+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:23:17.646+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:23:17.646+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:23:17.725+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:23:17.724+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:23:17.788+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.254 seconds
+[2026-04-21T20:23:48.121+0000] {processor.py:157} INFO - Started process (PID=773) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:23:48.123+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:23:48.125+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:23:48.124+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:23:48.155+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:23:48.220+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:23:48.220+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:23:48.278+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:23:48.277+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:23:48.319+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.205 seconds
+[2026-04-21T20:24:18.555+0000] {processor.py:157} INFO - Started process (PID=778) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:24:18.558+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:24:18.560+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:24:18.559+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:24:18.590+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:24:18.650+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:24:18.649+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:24:18.708+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:24:18.708+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:24:18.748+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.201 seconds
+[2026-04-21T20:24:48.829+0000] {processor.py:157} INFO - Started process (PID=783) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:24:48.831+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:24:48.833+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:24:48.832+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:24:48.865+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:24:48.938+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:24:48.937+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:24:48.996+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:24:48.996+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:24:49.034+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.214 seconds
+[2026-04-21T20:25:19.218+0000] {processor.py:157} INFO - Started process (PID=788) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:25:19.220+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:25:19.222+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:25:19.221+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:25:19.255+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:25:19.313+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:25:19.313+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:25:19.366+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:25:19.366+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:25:19.641+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.433 seconds
+[2026-04-21T20:25:49.887+0000] {processor.py:157} INFO - Started process (PID=793) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:25:49.888+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:25:49.890+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:25:49.889+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:25:49.918+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:25:49.981+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:25:49.981+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:25:50.298+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:25:50.298+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:25:50.350+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.473 seconds
+[2026-04-21T20:26:20.723+0000] {processor.py:157} INFO - Started process (PID=798) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:26:20.726+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:26:20.728+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:26:20.727+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:26:20.778+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:26:20.878+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:26:20.877+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:26:20.945+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:26:20.945+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:26:20.990+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.275 seconds
+[2026-04-21T20:26:51.306+0000] {processor.py:157} INFO - Started process (PID=803) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:26:51.308+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:26:51.312+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:26:51.311+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:26:51.355+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:26:51.429+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:26:51.429+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:26:51.495+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:26:51.495+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:26:51.546+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.252 seconds
+[2026-04-21T20:27:21.890+0000] {processor.py:157} INFO - Started process (PID=808) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:27:21.893+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:27:21.898+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:27:21.897+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:27:21.935+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:27:22.004+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:27:22.004+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:27:22.066+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:27:22.065+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:27:22.109+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.228 seconds
+[2026-04-21T20:27:52.385+0000] {processor.py:157} INFO - Started process (PID=813) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:27:52.388+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:27:52.391+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:27:52.390+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:27:52.427+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:27:52.491+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:27:52.490+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:27:52.564+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:27:52.564+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:27:52.631+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.254 seconds
+[2026-04-21T20:28:23.001+0000] {processor.py:157} INFO - Started process (PID=818) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:28:23.002+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:28:23.003+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:28:23.002+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:28:23.020+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:28:23.067+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:28:23.066+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:28:23.109+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:28:23.108+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:28:23.303+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.307 seconds
+[2026-04-21T20:28:53.541+0000] {processor.py:157} INFO - Started process (PID=823) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:28:53.544+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:28:53.545+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:28:53.545+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:28:53.573+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:28:53.634+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:28:53.633+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:28:53.915+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:28:53.915+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:28:53.946+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.412 seconds
+[2026-04-21T20:29:24.202+0000] {processor.py:157} INFO - Started process (PID=828) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:29:24.203+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:29:24.205+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:29:24.204+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:29:24.232+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:29:24.292+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:29:24.292+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:29:24.351+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:29:24.351+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:29:24.394+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.199 seconds
+[2026-04-21T20:29:54.616+0000] {processor.py:157} INFO - Started process (PID=833) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:29:54.617+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:29:54.619+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:29:54.619+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:29:54.650+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:29:54.708+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:29:54.708+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:29:54.759+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:29:54.758+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:10:00+00:00, run_after=2026-04-21T20:20:00+00:00
+[2026-04-21T20:29:54.795+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.187 seconds
+[2026-04-21T20:30:24.879+0000] {processor.py:157} INFO - Started process (PID=838) to work on /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:30:24.882+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/dbt_solar_pipeline.py for tasks to queue
+[2026-04-21T20:30:24.884+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:30:24.883+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:30:24.915+0000] {processor.py:839} INFO - DAG(s) dict_keys(['dbt_solar_pipeline']) retrieved from /opt/airflow/dags/dbt_solar_pipeline.py
+[2026-04-21T20:30:24.975+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:30:24.974+0000] {dag.py:2915} INFO - Sync 1 DAGs
+[2026-04-21T20:30:25.038+0000] {logging_mixin.py:151} INFO - [2026-04-21T20:30:25.037+0000] {dag.py:3696} INFO - Setting next_dagrun for dbt_solar_pipeline to 2026-04-21T20:20:00+00:00, run_after=2026-04-21T20:30:00+00:00
+[2026-04-21T20:30:25.084+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/dbt_solar_pipeline.py took 0.213 seconds
