@@ -1,0 +1,13 @@
+name: solar_pipeline
+version: 1.0
+config-version: 2
+
+profile: de_solar
+
+model-paths: ["models"]
+
+models:
+  solar_pipeline:
+    silver:
+      +materialized: table
+      +schema: silver
